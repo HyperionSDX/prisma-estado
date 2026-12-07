@@ -1,19 +1,18 @@
 {
   "servidor": {
-    "estado": "operativo",
-    "nombre": "Azure"
+    "estado": "caido",
+    "caido_desde": "2026-12-07T20:22-03:00"
   },
   "servicios": [
     {
       "nombre": "Prisma",
       "descripcion": "Asistente personal",
-      "estado": "operativo"
+      "estado": "caido"
     },
     {
       "nombre": "Botzy",
       "descripcion": "Bot de música",
-      "estado": "operativo",
-      "porcentaje_7d": 100.0
+      "estado": "caido"
     },
     {
       "nombre": "CeratiBot",
@@ -26,5 +25,5 @@
       "estado": "caido"
     }
   ],
-  "cambio": "2026-11-07T13:25-03:00"
+  "cambio": "2026-12-07T20:22-03:00"
 }
